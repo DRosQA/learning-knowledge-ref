@@ -66,6 +66,14 @@
 * not safe (can interfere with data) - definitely needs security measures
 * calls a specific resource (by ID etc.)
 * 405 Method not allowed when used on a collection
-* example uses: update user or item 
+* example uses: update user or item
+
+### POST vs PUT vs PATCH
+| method | create new                             | edit | edit partial |
+|--------|----------------------------------------|------|--------------|
+| POST   | ✔️️                                     | ❌   | ❌           |
+| PUT    | depends on implementation              | ✔️️   | ❌           |
+| PATCH  | depends on implementation, not advised | ❌   | ✔️️           |
+
 ## Other HTTP methods
 See web_basics/HTTPmethods.md
