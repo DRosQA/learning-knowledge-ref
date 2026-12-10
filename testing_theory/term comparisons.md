@@ -20,3 +20,33 @@ ex. sanitizing user input so they can't bypass their authorization
 
 Safety is a broader term used to indicate whether software is reliable and safe to use.
 ex. ensuring software failures don't brick the hardware it runs on
+
+### Implicit vs Explicit Wait vs Fluent Wait (Selenium)
+**Implicit wait** is the global setting for FindElement timeout. The default value is 0. Applied throught the entire lifespan of a WebDriver instance.
+```
+driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
+```
+
+`Wait` is an interface with an `until()` method.
+`FluentWait` is a class that implements it, with configurable timeout, polling and ignored exceptions.
+```
+Wait<WebDriver> fluent = new FluentWait<>(driver)
+        .withTimeout(Duration.ofSeconds(30))
+        .pollingEvery(Duration.ofSeconds(2))
+        .ignoring(NoSuchElementException.class)
+        .ignoring(StaleElementReferenceException.class);
+WebElement report = fluent.until(
+    d -> d.findElement(By.id("report-ready"))
+);
+```
+
+**Explicit wait** is the name for applying a Wait via WebDriverWait, which extends FluentWait with sensible defaults: polling every 500 ms and ignoring NotFoundException. It allows you to wait for a specific condition on a specific element, polling until it's true or the timeout expires.
+```
+Wait<WebDriverWait> wait = new WebDriverWait(driver, Duration.ofSeconds(10));
+WebElement element = wait.until(ExpectedConditions.elementToBeClickable(By.id("submit"));
+```
+
+
+
+
+
