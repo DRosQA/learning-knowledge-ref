@@ -21,7 +21,7 @@ ex. sanitizing user input so they can't bypass their authorization
 Safety is a broader term used to indicate whether software is reliable and safe to use.
 ex. ensuring software failures don't brick the hardware it runs on
 
-### Implicit vs Explicit Wait vs Fluent Wait (Selenium)
+### Implicit Wait vs Explicit Wait vs Fluent Wait (Selenium)
 **Implicit wait** is the global setting for FindElement timeout. The default value is 0. Applied throught the entire lifespan of a WebDriver instance.
 ```
 driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
