@@ -1,5 +1,0 @@
-basic concepts
-
-commands
-
-troubleshooting

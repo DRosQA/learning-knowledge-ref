@@ -17,7 +17,7 @@ ex. MenuCombo class contains components for Pizza(MenuItem) and Drink(MenuItem)
 
 ## Abstraction
 …details of implementation should be hidden inside classes, and only relevant info/data should be exposed. 
-In OOP, not entirely related to [[oop elements|abstract class and abstract method]].
+In OOP, not entirely related to [[elements|abstract class and abstract method]].
 
 ex. Pizza(MenuItem) only exposes price, and doesn't show how its calculated outside, because things that just want to know the price don't care about taxes and retail margins
 
@@ -28,4 +28,4 @@ ex. int and float are polymorphic because both are **numbers** and can both use 
 ex. int and "2".ToInt() are polymorphic ad hoc, because both can use math operators
 ex. Pizza(MenuItem) and Drink(MenuItem) are polymorphic because both can use order_from_menu()
 
-See also [[general concepts|duck typing]]
+See also [[general_concepts|duck typing]]

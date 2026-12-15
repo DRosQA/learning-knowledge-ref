@@ -1,0 +1,1 @@
+https://pl.wikipedia.org/wiki/Content_delivery_network

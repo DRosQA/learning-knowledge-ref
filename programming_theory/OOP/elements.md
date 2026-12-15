@@ -12,7 +12,7 @@ class that cannot be instantiated directly, only via subclasses.
 ### concrete class
 non-abstract class. Class that can be instantiated.
 ## factory
-class for creating objects. An **[[oop concepts|abstraction]]** of a **constructor** class
+class for creating objects. An **[[concepts|abstraction]]** of a **constructor** class
 
 ## Object 
 representation of a thing in the software, an **instance** of a **class**. Holds state, behavior and identity.
@@ -50,7 +50,7 @@ element created from a base template.
 function which is used to create an object.
 
 ## Component
-self-contained piece of code that can be re-used easily. Establishes a "has-A" relationship (an animal **has** legs). See [[oop concepts|encapsulation]].
+self-contained piece of code that can be re-used easily. Establishes a "has-A" relationship (an animal **has** legs). See [[concepts|encapsulation]].
 
 ## Container
 class which's purpose is to hold objects rather than provide new functionality.

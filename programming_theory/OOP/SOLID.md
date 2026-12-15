@@ -1,0 +1,1 @@
+https://simple.wikipedia.org/wiki/SOLID_(object-oriented_design)

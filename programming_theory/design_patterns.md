@@ -3,7 +3,7 @@ Those from "Design Patterns" book are listed first.
 ## Creational
 About how to create objects
 ### Factory method
-Provide an way for creating a **single** object, but let subclasses decide which class to instantiate. Provides [[oop concepts|polymorphism]] to object creation, not only object use.
+Provide an way for creating a **single** object, but let subclasses decide which class to instantiate. Provides [[concepts|polymorphism]] to object creation, not only object use.
 
 Use the Factory Method pattern when
 - a class can't anticipate the class of objects it must create
